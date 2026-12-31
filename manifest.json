@@ -1,6 +1,6 @@
 {
   "plugin": "nexus-ultra-depth-cinema",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "status": "FROZEN_BY_DEFAULT",
   "freeze_policy": "NEVER modify any file inside this plugin during video creation, editing, or iteration tasks unless the user EXPLICITLY instructs to update the plugin.",
   "separate_from": "SUPREME_STYLE_PLUGIN (v16.0)",
@@ -66,5 +66,19 @@
       10
     ],
     "mandatory_critique_rounds": 10
+  },
+  "realistic_shadow_casting": {
+    "version": "1.2.0",
+    "additive_only": true,
+    "tool": "tools/realistic_shadow_caster_v16.py",
+    "doc": "docs/07_REALISTIC_SHADOW_CASTING_AND_OCCLUSION_LAW.md",
+    "proof_image": "evidence/shadow_physics_proof_sheet.jpg",
+    "features": [
+      "cast_contact_ao",
+      "cast_floor_shadow_pcss",
+      "cast_point_light_wall_shadow",
+      "carve_volumetric_shadow_lanes",
+      "apply_multi_light_shadows"
+    ]
   }
 }

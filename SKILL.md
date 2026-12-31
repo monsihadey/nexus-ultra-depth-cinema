@@ -68,3 +68,15 @@ Before generating ANY image, cutout, animation, or audio frame, EVERY AI MUST:
 7. **Cinema Color Design & 6 LUTs (`apply_cinema_grade_lut`)** + **Action→Reaction Rigid MLS/Liquify Physics** + **3D Factually-Correct Maps & Animated Cards** + **`earshot`-Audited Realistic SFX** + **10× Visualize→Critique→Auto-Fix Loop**!
 <!-- /V16.1_DEEP_EXECUTION_BRAIN_LOCK -->
 
+
+
+<!-- V16.2_REALISTIC_SHADOW_CASTING_LOCK -->
+## MANDATORY V16.2 REALISTIC SHADOW CASTING & LIGHT-OCCLUSION LAW (ADDITIVE!)
+Whenever ANY subject, character, arm, pillar, prop, crown, or card sits between **ANY light source** and a surface or camera, it MUST cast a physically accurate shadow via `tools/realistic_shadow_caster_v16.py` (never dead `#000000` ovals or floating cutouts!):
+- **Contact AO** (`cast_contact_ao`) grounds feet/hands/props right at the surface seam.
+- **Floor PCSS** (`cast_floor_shadow_pcss`) stretches away from light with sharp-at-feet → soft-at-tip progressive blur + ambient fill tint.
+- **Point / Spot Radial Wall Shadows** (`cast_point_light_wall_shadow`) expand/blur by `M=(wall_z-light_z)/(occ_z-light_z)` and `source_radius_px` (crisp for bare bulbs/lightning; soft for windows).
+- **Ray-Marched Volumetric Shadow Lanes** (`carve_volumetric_shadow_lanes`) let occluders literally carve dark crepuscular shadow rays straight through godrays, fog, blue storm shafts, or red moon haze!
+- **Multi-Light Reactivity** (`apply_multi_light_shadows`) stacks independent opposing shadows scaling proportionally with each light's live flicker/lightning intensity!
+- Visual 4-scenario proof bundled: `shadow_physics_proof_sheet.jpg`.
+<!-- /V16.2_REALISTIC_SHADOW_CASTING_LOCK -->
