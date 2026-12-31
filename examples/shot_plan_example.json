@@ -1,0 +1,62 @@
+{
+  "name": "roman_v16_ultra_depth_example",
+  "engine_routing_policy": {
+    "engine_a_min_ratio": 0.60,
+    "engine_b_max_per_60s": 3,
+    "rule_of_thirds_scope": "100% of scenes"
+  },
+  "shots": [
+    {
+      "id": "S0",
+      "start_s": 0.0,
+      "end_s": 2.8,
+      "engine": "MULTI_LAYER_PUPPET_25D",
+      "media_kind": "painted_scene",
+      "angle_type": "EXTREME_WIDE_CRANE",
+      "shot_size": "EWS",
+      "composition_mode": "power_center",
+      "eye_xy_norm": [0.50, 0.36],
+      "headroom_frac": 0.11,
+      "gaze_dir": "center"
+    },
+    {
+      "id": "S1",
+      "start_s": 2.5,
+      "end_s": 9.4,
+      "engine": "MULTI_LAYER_PUPPET_25D",
+      "media_kind": "painted_scene",
+      "angle_type": "ARC_ORBIT_LEFT",
+      "shot_size": "CU",
+      "composition_mode": "thirds_left",
+      "eye_xy_norm": [0.33, 0.34],
+      "headroom_frac": 0.09,
+      "gaze_dir": "right"
+    },
+    {
+      "id": "S2",
+      "start_s": 9.35,
+      "end_s": 15.85,
+      "engine": "MULTI_LAYER_PUPPET_25D",
+      "media_kind": "painted_scene",
+      "angle_type": "LOW_ANGLE_HERO_PUSH",
+      "shot_size": "MCU",
+      "composition_mode": "power_center",
+      "eye_xy_norm": [0.50, 0.36],
+      "headroom_frac": 0.10,
+      "gaze_dir": "center"
+    },
+    {
+      "id": "S3",
+      "start_s": 15.85,
+      "end_s": 21.5,
+      "engine": "MULTI_LAYER_PUPPET_25D",
+      "media_kind": "painted_scene",
+      "angle_type": "HITCHCOCK_DOLLY_ZOOM",
+      "shot_size": "CU",
+      "composition_mode": "power_center",
+      "eye_xy_norm": [0.50, 0.36],
+      "headroom_frac": 0.10,
+      "gaze_dir": "center"
+    }
+  ]
+}

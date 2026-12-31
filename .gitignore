@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+parts/
+*.tmp.*
+.DS_Store

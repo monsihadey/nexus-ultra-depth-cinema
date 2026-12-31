@@ -1,0 +1,57 @@
+{
+  "plugin": "nexus-ultra-depth-cinema",
+  "version": "1.0.0",
+  "status": "FROZEN_BY_DEFAULT",
+  "freeze_policy": "NEVER modify any file inside this plugin during video creation, editing, or iteration tasks unless the user EXPLICITLY instructs to update the plugin.",
+  "separate_from": "SUPREME_STYLE_PLUGIN (v16.0)",
+  "reference_build": {
+    "name": "Roman v16 Ultra-Depth (Caesar Assassination & Augustus Coronation)",
+    "resolution": "1280x720",
+    "fps": 30,
+    "duration_s": 21.5,
+    "loudness_lufs": -13.8,
+    "true_peak_dbfs": -1.0,
+    "earshot_p_real": 0.97,
+    "arm_bounds_verified": "L=0, R=1279 across lt=0.3..4.5s",
+    "camera_orbits_deg": {
+      "S0_crane": "yaw -5.8 -> +1.4, pitch +4.6 -> +0.6, z -0.92 -> +0.56, 30 -> 43mm",
+      "S1_ambush": "arc -12.5 -> +8.5 (21 deg), focal 40 -> 50mm, rack focus 2.55m -> 1.96m, Dutch snap -3.4 deg",
+      "S2_coronation": "arc -11.5 -> +12.5 (24 deg), cam_y +0.14 -> 0.0, pitch +2.8 -> +1.0",
+      "S3_finale": "Hitchcock Dolly-Zoom 48mm -> 21mm (cam_z 0 -> 1.32m)"
+    }
+  },
+  "engines": {
+    "Engine_A": "MULTI_LAYER_PUPPET_25D (>=60% of shots, ALL painted_scene beats; BANNED on map/archival_photo)",
+    "Engine_B": "NEURAL_DEPTH_3D_ORBIT (<=3 well-made scenes per 60s video; crisp >=1000px maps & real archival photos ONLY)"
+  },
+  "automated_gates": [
+    "cinema_core_v16.audit_engine_balance_and_routing",
+    "cinema_core_v16.audit_camera_angle_diversity",
+    "cinema_core_v16.audit_rule_of_thirds_and_cinema",
+    "cinema_core_v16.audit_image_quality_and_clarity",
+    "cinema_core_v16.audit_vfx_restraint",
+    "cinema_core_v16.audit_text_safe_zone",
+    "cinema_core_v16.audit_earshot_audio_gate",
+    "unified_scene_lighting.audit_documentary_gates",
+    "unified_scene_lighting.apply_unified_scene_light"
+  ],
+  "tools": [
+    "tools/relief_portrait_3d.py",
+    "tools/cinema_core_v16.py",
+    "tools/unified_scene_lighting.py",
+    "tools/camera_rig_3d.py",
+    "tools/mls_puppet_v15.py",
+    "tools/cinema_fx_v12.py",
+    "tools/cinema_fx_v13.py",
+    "tools/cinema_fx_v14.py",
+    "tools/parallax_layer_builder.py",
+    "tools/depth_8layer_parallax.py"
+  ],
+  "docs": [
+    "docs/01_ULTRA_DEPTH_3D_ARCHITECTURE.md",
+    "docs/02_RIGID_MLS_PUPPET_PIN_ENGINE.md",
+    "docs/03_RIGID_CINEMA_AND_RULE_OF_THIRDS.md",
+    "docs/04_DUAL_ENGINE_ROUTING_AND_AUDIO.md",
+    "docs/05_PLUGIN_FREEZE_POLICY.md"
+  ]
+}
