@@ -80,3 +80,12 @@ Whenever ANY subject, character, arm, pillar, prop, crown, or card sits between 
 - **Multi-Light Reactivity** (`apply_multi_light_shadows`) stacks independent opposing shadows scaling proportionally with each light's live flicker/lightning intensity!
 - Visual 4-scenario proof bundled: `shadow_physics_proof_sheet.jpg`.
 <!-- /V16.2_REALISTIC_SHADOW_CASTING_LOCK -->
+
+
+<!-- V16.3_ZERO_HALF_CUT_CHARACTERS_LOCK -->
+## MANDATORY V16.3 ZERO HALF-CUT CHARACTERS, MISSING SHOULDERS & FLOATING TORSOS LAW (ADDITIVE!)
+COMPLETELY DISALLOWS placing ANY character, bust, soldier, or subject cutout that is cut in half, missing a shoulder, sliced straight along a side/arm, decapitated at the crown, or floating with a flat bottom cut mid-frame!
+- **Enforcer Tool:** `tools/character_completeness_gate_v16.py` (`audit_character_completeness()`, `annotate_cutout_completeness()`).
+- **Mandatory Spec:** Always include `"FULL UNCROPPED SILHOUETTE, both left and right shoulders completely visible, full head and crown intact, generous 15% empty background margin"` in character generation prompts — OR anchor edge-entering arms strictly past `x <= 0` / `x >= W-1` across the entire camera orbit, OR anchor busts flush at `y >= H-1` / behind a real foreground desk/ledge occluder!
+- **Visual Proofs Added:** `character_completeness_proof.jpg` (real gate catching straight shoulder chops on `caesar_cu.png` and `augustus_cu.png`!) + `shadow_physics_proof_sheet_clean.jpg` (clean unchopped column shadow proof — zero half-cut characters!).
+<!-- /V16.3_ZERO_HALF_CUT_CHARACTERS_LOCK -->
