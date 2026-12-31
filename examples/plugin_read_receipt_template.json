@@ -1,0 +1,10 @@
+{
+  "plugin_name": "REPLACE_WITH_PLUGIN_NAME",
+  "ai_attestation": "I read EVERY file in this plugin completely before generating any asset or frame, and I will execute every required gate on every scene.",
+  "files_read": [
+    {
+      "file": "SKILL.md",
+      "key_rule_summary": "EXAMPLE: Replace with every actual plugin file and a >=15-char operative summary before calling audit_plugin_read_receipt()."
+    }
+  ]
+}

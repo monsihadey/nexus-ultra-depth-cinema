@@ -23,3 +23,17 @@ python3 tools/relief_portrait_3d.py
 ## Evidence
 - `evidence/roman_v16_final_MP4_verify.jpg` — 8 verified frames from the encoded 21.500 s master MP4.
 - `evidence/roman_v16_orbit_compare.jpg` — Side-by-side `-13°` vs `+13°` 3D facial relief & temple banner sweep.
+
+
+<!-- V16.1_DEEP_EXECUTION_BRAIN_LOCK -->
+## MANDATORY V16.1 DEEP EXECUTION BRAIN (ADDITIVE — ZERO PRIOR RULES REMOVED!)
+Before generating ANY image, cutout, animation, or audio frame, EVERY AI MUST:
+1. **Read EVERY `.md`, `.json`, and `.py` file in this plugin** and pass `tools/scene_placement_and_lighting_v16.py:audit_plugin_read_receipt()` (`examples/plugin_read_receipt_template.json`) — **ZERO surface-skimming!**
+2. **Literal Narration → Duration → Sub-Beats → Dedicated Asset Manifest** (`examples/hitler_farewell_handshake_manifest.json` — e.g. *"Hitler says goodbye to his soldiers, shook their hands"* = Shot A wide staggered soldier cutouts + Hitler sliding left, Shot B zoomed-in match-BG handshake close-up with two dedicated off-edge MLS arms clasping at `(0.50W, 0.56H)` — **NEVER a static seated chair pan!**).
+3. **Exact Placement Math (`place_hero_on_thirds`, `place_two_shot_interaction`, `place_crowd_staggered`)** — NEVER drop characters randomly!
+4. **7–8 Min (up to 15) True Z-Layers** (`audit_layer_stack`), **3–4 Min / 9–10 Max Motivated FX Assets** (`audit_scene_fx_budget`), **zero bad fog/smog overlays**.
+5. **1200% Cutout Perfection** — `audit_cutout_alpha_quality()` + visual inspection of **dark + white + magenta checkerboard** `build_cutout_triple_bg_proof()` (caught shirt-cuff bite vs clean `halo=0.000` proof in evidence!).
+6. **Ambiance-Matched 2.5D/3D Volumetric Rays (`render_depth_volumetric_rays`) + Reactive Multi-Source Directional Lighting & Thunderstorm Lightning (`compute_lightning_storm_profile`, `apply_directional_reactive_light`)** — blue storm → blue rays; red moon → crimson rays; left window lightning → left side of face/body/props flashes identically!
+7. **Cinema Color Design & 6 LUTs (`apply_cinema_grade_lut`)** + **Action→Reaction Rigid MLS/Liquify Physics** + **3D Factually-Correct Maps & Animated Cards** + **`earshot`-Audited Realistic SFX** + **10× Visualize→Critique→Auto-Fix Loop**!
+<!-- /V16.1_DEEP_EXECUTION_BRAIN_LOCK -->
+

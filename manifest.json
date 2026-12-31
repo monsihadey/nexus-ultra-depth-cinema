@@ -1,6 +1,6 @@
 {
   "plugin": "nexus-ultra-depth-cinema",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "status": "FROZEN_BY_DEFAULT",
   "freeze_policy": "NEVER modify any file inside this plugin during video creation, editing, or iteration tasks unless the user EXPLICITLY instructs to update the plugin.",
   "separate_from": "SUPREME_STYLE_PLUGIN (v16.0)",
@@ -53,5 +53,18 @@
     "docs/03_RIGID_CINEMA_AND_RULE_OF_THIRDS.md",
     "docs/04_DUAL_ENGINE_ROUTING_AND_AUDIO.md",
     "docs/05_PLUGIN_FREEZE_POLICY.md"
-  ]
+  ],
+  "deep_execution_brain": {
+    "doc": "docs/06_MASTER_EXECUTION_BRAIN_PLACEMENT_LIGHTING_CUTOUTS.md",
+    "tool": "tools/scene_placement_and_lighting_v16.py",
+    "worked_example": "examples/hitler_farewell_handshake_manifest.json",
+    "read_receipt_template": "examples/plugin_read_receipt_template.json",
+    "min_layers_per_scene": 7,
+    "max_layers_per_scene": 15,
+    "fx_assets_per_scene": [
+      3,
+      10
+    ],
+    "mandatory_critique_rounds": 10
+  }
 }

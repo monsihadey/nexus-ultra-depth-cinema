@@ -1,0 +1,113 @@
+{
+  "example_name": "Hitler Farewell Handshake — Exact Literal Narration-to-Scene Gold Standard",
+  "anti_pattern_banned": "Hitler sitting motionless on a chair with generic 2D pan/zoom parallax across the narration!",
+  "scenes": [
+    {
+      "id": "S_FAREWELL_A",
+      "narration_line": "Hitler says goodbye to his soldiers before dying,",
+      "duration_s": 2.6,
+      "angle_type": "OVER_THE_SHOULDER",
+      "shot_size": "WS",
+      "rule_of_thirds_mode": "two_shot_opposing_thirds",
+      "sub_beats": [
+        "0.0-1.1s: Overcast Chancellery courtyard reveals 4 staggered soldier cutouts on LEFT third facing RIGHT toward Hitler on RIGHT third.",
+        "1.1-2.6s: Hitler glides smoothly LEFT toward the lead soldier with MLS coat-hem sway & reaching arm; lead soldier raises right arm forward in anticipation."
+      ],
+      "cutout_assets": [
+        {"file": "soldier_01_lead_rgba.png", "role": "foreground_soldier", "triple_bg_verified": true},
+        {"file": "soldier_02_mid_rgba.png", "role": "midground_soldier", "triple_bg_verified": true},
+        {"file": "soldier_03_mid_rgba.png", "role": "midground_soldier", "triple_bg_verified": true},
+        {"file": "soldier_04_back_rgba.png", "role": "background_soldier", "triple_bg_verified": true},
+        {"file": "soldier_reach_arm_rgba.png", "role": "separate_animated_limb", "triple_bg_verified": true},
+        {"file": "hitler_full_coat_rgba.png", "role": "hero_right_third", "triple_bg_verified": true}
+      ],
+      "layers": [
+        {"role": "BG", "z_meters": 16.0, "asset": "courtyard_overcast_1344x756.jpg"},
+        {"role": "MID_ARCH", "z_meters": 9.5, "asset": "chancellery_wall_ruin_rgba.png"},
+        {"role": "VOLUMETRIC", "z_meters": 6.2, "asset": "overcast_slate_day_depth_godrays"},
+        {"role": "CROWD", "z_meters": 3.8, "asset": "soldier_04_back_rgba.png"},
+        {"role": "CROWD", "z_meters": 3.4, "asset": "soldier_03_mid_rgba.png"},
+        {"role": "CROWD", "z_meters": 3.1, "asset": "soldier_02_mid_rgba.png"},
+        {"role": "CROWD", "z_meters": 2.8, "asset": "soldier_01_lead_rgba.png"},
+        {"role": "HERO", "z_meters": 2.55, "asset": "hitler_full_coat_rgba.png"},
+        {"role": "ACTION_LIMB", "z_meters": 2.42, "asset": "soldier_reach_arm_rgba.png"},
+        {"role": "NEAR_BOKEH", "z_meters": 1.30, "asset": "overcast_ash_bokeh_motes"},
+        {"role": "FG_OCCLUDER", "z_meters": 0.92, "asset": "stone_arch_pillar_blur_rgba.png"}
+      ],
+      "fx_assets": [
+        "overcast_slate_day_depth_godrays",
+        "shaft_locked_ash_dust",
+        "directional_overcast_nuke_lightwrap",
+        "mls_coat_hem_and_stride_rig",
+        "cast_ground_contact_shadows",
+        "near_camera_bokeh_motes",
+        "distant_sky_coc_bokeh"
+      ],
+      "volumetric_color_match": "overcast_slate_day (#C2D6E6 matched to cloudy courtyard sky)",
+      "directional_light_sources": [
+        {"source": "overcast_sky_upper_left", "side": "left", "rgb": [0.76, 0.84, 0.90], "reactive_flicker": "soft cloud drift + subtle distant artillery amber pulse"}
+      ],
+      "action_reaction_pairs": [
+        {"action": "Hitler strides slowly left extending hand", "reaction": "Lead soldier straightens posture, lifts right forearm & coat cuff lags 110ms behind"}
+      ],
+      "puppet_pin_or_liquify_rigs": ["mls_rigid_coat_hem_lag", "mls_reaching_arm_wrist_arc", "subtle_overcast_flag_ripple"],
+      "sfx_cues": [
+        {"cue": "gravel_boot_footsteps", "source": "Mixkit/Openverse", "min_earshot_z": 2.0},
+        {"cue": "distant_artillery_low_rumble", "source": "Mixkit", "min_earshot_z": 2.5},
+        {"cue": "wool_coat_rustle", "source": "Openverse", "min_earshot_z": 2.0}
+      ],
+      "color_lut": "COLD_BUNKER_SLATE",
+      "critique_rounds": 10
+    },
+    {
+      "id": "S_FAREWELL_B",
+      "narration_line": "shook their hands.",
+      "duration_s": 2.2,
+      "angle_type": "MACRO_RACK_CU",
+      "shot_size": "ECU",
+      "rule_of_thirds_mode": "power_center_clasp_anchor_0.50W_0.56H",
+      "sub_beats": [
+        "2.6-3.0s: Match-cut zoomed into exact same courtyard BG heavily blurred (aperture_k=2.8); left soldier hand & right Hitler hand close 40px gap to palm clasp.",
+        "3.0-4.8s: Two firm handshake pumps (+/-18px @ 2.2Hz) with Rigid MLS starch-locked wrist bones, thumb squeeze, wool-cuff lag, contact palm shadow & sky rim wrap."
+      ],
+      "cutout_assets": [
+        {"file": "soldier_hand_sleeve_left_rgba.png", "role": "off_edge_left_arm", "edge_touch": "left", "triple_bg_verified": true},
+        {"file": "hitler_hand_sleeve_right_rgba.png", "role": "off_edge_right_arm", "edge_touch": "right", "triple_bg_verified": true}
+      ],
+      "layers": [
+        {"role": "BG", "z_meters": 8.0, "asset": "courtyard_overcast_1344x756.jpg (heavy CoC bokeh)"},
+        {"role": "VOLUMETRIC", "z_meters": 5.5, "asset": "overcast_slate_day_depth_godrays"},
+        {"role": "MID_BOKEH", "z_meters": 3.6, "asset": "blurred_background_soldiers_silhouette"},
+        {"role": "HERO", "z_meters": 2.18, "asset": "soldier_hand_sleeve_left_rgba.png"},
+        {"role": "ACTION_LIMB", "z_meters": 2.12, "asset": "hitler_hand_sleeve_right_rgba.png"},
+        {"role": "CONTACT_SHADOW", "z_meters": 2.10, "asset": "inter_palm_soft_ao_shadow"},
+        {"role": "NEAR_BOKEH", "z_meters": 1.25, "asset": "near_bokeh_ash_motes"},
+        {"role": "FG_OCCLUDER", "z_meters": 0.90, "asset": "vignette_shoulder_frame_blur"}
+      ],
+      "fx_assets": [
+        "overcast_slate_day_depth_godrays",
+        "shaft_locked_dust_particles",
+        "dual_sleeve_directional_lightwrap",
+        "inter_palm_contact_shadow",
+        "mls_rigid_handshake_pump_rig",
+        "near_bokeh_ash_motes",
+        "creamy_thin_lens_bokeh_bg"
+      ],
+      "volumetric_color_match": "overcast_slate_day (#C2D6E6 matching Shot A identically)",
+      "directional_light_sources": [
+        {"source": "overcast_sky_upper_left", "side": "left", "rgb": [0.76, 0.84, 0.90], "reactive_flicker": "coupled exposure + soft cool-blue rim wrap on BOTH sleeves"}
+      ],
+      "action_reaction_pairs": [
+        {"action": "Right hand grips & pumps downward", "reaction": "Left hand yields +18px with 40ms elasticity, sleeve cuff trails upward, inter-palm shadow tightens"}
+      ],
+      "puppet_pin_or_liquify_rigs": ["mls_rigid_handshake_starch_wrist_2.2Hz", "mls_secondary_cuff_drape_lag"],
+      "sfx_cues": [
+        {"cue": "palm_skin_clasp_foley", "source": "Openverse", "min_earshot_z": 2.0},
+        {"cue": "coat_sleeve_cloth_brush", "source": "Openverse", "min_earshot_z": 2.0},
+        {"cue": "somber_low_cello_sustain", "source": "earshot/Mixkit", "min_earshot_z": 2.8}
+      ],
+      "color_lut": "COLD_BUNKER_SLATE",
+      "critique_rounds": 10
+    }
+  ]
+}
